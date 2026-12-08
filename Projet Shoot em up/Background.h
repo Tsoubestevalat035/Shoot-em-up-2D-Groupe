@@ -1,6 +1,6 @@
 #pragma once
 #include <SDL3/SDL.h>
-#include <array>
+#include <vector>
 
 struct Calque {
 	const char* fichier;
@@ -8,9 +8,7 @@ struct Calque {
 	SDL_Texture* texture = nullptr;
 };
 
-
 bool dessinerCalque(SDL_Renderer* rendu, const Calque& plan, double cameraX);
 
-
-constexpr int largeur = 800;
-constexpr int hauteur = 600;
+constexpr int largeurfen = 1280;
+constexpr int hauteurfen = 720;

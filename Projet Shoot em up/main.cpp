@@ -1,3 +1,5 @@
+
+
 #include <iostream>
 #include "Affichage.h"
 #include "Background.h"
@@ -13,11 +15,13 @@ int main()
     SDL_Window* fenetre = nullptr;
     SDL_Renderer* rendu = nullptr;
     if (!SDL_CreateWindowAndRenderer("CyberFunk",
-        largeur, hauteur, 0, &fenetre, &rendu)) {
+        largeurfen, hauteurfen, 0, &fenetre, &rendu)) {
         SDL_Log("Fenetre : %s", SDL_GetError());
         SDL_Quit();
         return 1;
     }
+
+    
 
     const int resultat = renderBackground(rendu);
     SDL_DestroyRenderer(rendu);
