@@ -111,7 +111,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Dev\SDL3\include;$(USERPROFILE)\Documents\SDL3_image-3.4.10\include;$(USERPROFILE)\Documents\SDL3-3.4.20\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(USERPROFILE)\Documents\SDL3_image-3.4.10\include;$(USERPROFILE)\Documents\SDL3-3.4.20\include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -157,16 +157,13 @@ xcopy /E /I /Y "$(ProjectDir)assets" "$(TargetDir)assets\"</Command>
   <ItemGroup>
     <ClCompile Include="Affichage.cpp" />
     <ClCompile Include="Background.cpp" />
-    <ClCompile Include="Player.cpp" />
-    <ClCompile Include="Projet Shoot em up.cpp">
-      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Dev\SDL3\include; C:\Dev\SDL3_image\include</AdditionalIncludeDirectories>
-      <AdditionalIncludeDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Avaesken\Documents\SDL3-3.4.20\include;C:\Users\Avaesken\Documents\SDL3_image-3.4.10\include</AdditionalIncludeDirectories>
-    </ClCompile>
+    <ClCompile Include="Jeu.cpp" />
+    <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Affichage.h" />
     <ClInclude Include="Background.h" />
-    <ClInclude Include="Player.h" />
+    <ClInclude Include="Jeu.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
